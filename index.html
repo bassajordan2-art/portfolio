@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio de Bassa Bassa Jordan, Étudiant en Informatique à l'UFR SFA. Découvrez mes projets, compétences et mon parcours.">
+    <title>Bassa Bassa Jordan | Portfolio</title>
+    
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- FontAwesome pour les icônes -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    
+    <!-- Animation on Scroll (AOS) CSS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <!-- Google Fonts (Inter) -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Lien vers le fichier CSS séparé -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body data-bs-spy="scroll" data-bs-target="#navbar" data-bs-offset="100" tabindex="0">
+
+    <!-- Navbar Sticky -->
+    <nav id="navbar" class="navbar navbar-expand-lg fixed-top py-3">
+        <div class="container">
+            <a class="navbar-brand" href="#accueil">B. JORDAN</a>
+            
+            <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto align-items-center">
+                    <li class="nav-item"><a class="nav-link active" href="#accueil">Accueil</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#apropos">À propos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#competences">Compétences</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#projets">Projets</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                    <!-- Bouton Mode Sombre -->
+                    <li class="nav-item">
+                        <div id="theme-toggle" class="theme-toggle" title="Activer le mode sombre">
+                            <i class="fas fa-moon"></i>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Section 1 : Accueil (Hero) -->
+    <section id="accueil" class="hero-section">
+        <div class="container text-center">
+            <div class="row justify-content-center">
+                <div class="col-md-10 col-lg-8" data-aos="zoom-in" data-aos-duration="1000">
+                    <img src="profil.jpeg" alt="Bassa Bassa Jordan" class="profile-img rounded-circle mb-4">
+                    <h1 class="display-4 hero-name mb-2">Bassa Bassa Jordan</h1>
+                    <!-- Texte animé (Typing effect) -->
+                    <p class="lead text-secondary mb-4 fs-4">
+                        Je suis <span class="typed-text"></span><span class="cursor">&nbsp;</span>
+                    </p>
+                    <div class="d-flex justify-content-center gap-3 flex-wrap">
+                        <a href="#projets" class="btn btn-primary px-4 py-2 rounded-pill shadow-sm">
+                            <i class="fas fa-eye me-2"></i>Voir mes projets
+                        </a>
+                        <!-- BOUTON CV MIS À JOUR ICI -->
+                        <a href="MON_CV.pdf" download="CV_Jordan_Bassa.pdf" class="btn btn-outline-primary px-4 py-2 rounded-pill shadow-sm">
+                            <i class="fas fa-download me-2"></i>Télécharger mon CV
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 2 : À propos -->
+    <section id="apropos" class="section-padding">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">À propos de moi</h2>
+            <div class="row justify-content-center mt-5">
+                <div class="col-lg-10" data-aos="fade-up" data-aos-delay="100">
+                    <div class="about-card p-4 p-md-5 text-center text-md-start">
+                        <div class="row align-items-center">
+                            <div class="col-md-3 text-center mb-4 mb-md-0">
+                                <i class="fas fa-graduation-cap fa-4x text-primary"></i>
+                            </div>
+                            <div class="col-md-9">
+                                <h3 class="h4 fw-bold mb-3">Mon Parcours Académique</h3>
+                                <p class="text-secondary fs-6 mb-3">
+                                    Titulaire d'un <strong>baccalauréat obtenu en 2023</strong>, j'ai rapidement orienté ma passion vers les sciences et les nouvelles technologies.
+                                </p>
+                                <p class="text-secondary fs-6 mb-0">
+                                    Je poursuis actuellement mes études universitaires à l'<strong>UFR Sciences Fondamentales et Appliquées (SFA)</strong>. Mon cursus allie rigueur mathématique et logique informatique, me permettant de développer une approche analytique pointue.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Qualités et Loisirs -->
+            <div class="row g-4 mt-4 justify-content-center">
+                <div class="col-md-5" data-aos="fade-up" data-aos-delay="200">
+                    <div class="about-card p-4 text-center h-100">
+                        <i class="fas fa-brain fa-3x text-primary mb-4"></i>
+                        <h4 class="fw-bold mb-3">Rigueur & Analyse</h4>
+                        <p class="text-secondary mb-0">Approche méthodique pour comprendre et résoudre efficacement les problèmes complexes de développement.</p>
+                    </div>
+                </div>
+                <div class="col-md-5" data-aos="fade-up" data-aos-delay="300">
+                    <div class="about-card p-4 text-center h-100">
+                        <i class="fas fa-basketball-ball fa-3x text-warning mb-4"></i>
+                        <h4 class="fw-bold mb-3">Basketball & Esprit d'équipe</h4>
+                        <p class="text-secondary mb-0">Esprit de cohésion, compétition et dépassement de soi, des valeurs que j'applique aussi dans mes projets.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 3 : Compétences & Outils -->
+    <section id="competences" class="section-padding bg-alt">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">Mes Compétences Techniques</h2>
+            <p class="text-center text-secondary mb-5" data-aos="fade-up" data-aos-delay="100">Les technologies que j'utilise pour concevoir des solutions performantes.</p>
+            
+            <div class="row g-4">
+                <!-- Carte Développement -->
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="skill-category-card p-4 h-100 text-center">
+                        <i class="fas fa-code fa-2x text-primary mb-3"></i>
+                        <h5 class="fw-bold mb-4">Développement</h5>
+                        <div class="d-flex flex-wrap justify-content-center">
+                            <div class="skill-badge"><i class="fab fa-html5" style="color: #E34F26;"></i> HTML/CSS</div>
+                            <div class="skill-badge"><i class="fas fa-file-code text-primary"></i> Langage C</div>
+                            <div class="skill-badge"><i class="fab fa-python" style="color: #3776AB;"></i> Python</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Carte Data & Modélisation -->
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+                    <div class="skill-category-card p-4 h-100 text-center">
+                        <i class="fas fa-database fa-2x text-info mb-3"></i>
+                        <h5 class="fw-bold mb-4">Data & Modélisation</h5>
+                        <div class="d-flex flex-wrap justify-content-center">
+                            <div class="skill-badge"><i class="fas fa-table" style="color: #336791;"></i> SQL</div>
+                            <div class="skill-badge"><i class="fas fa-project-diagram text-info"></i> Merise</div>
+                            <div class="skill-badge"><i class="fas fa-square-root-variable text-danger"></i> MATLAB</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Carte Réseaux & Environnement -->
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="300">
+                    <div class="skill-category-card p-4 h-100 text-center">
+                        <i class="fas fa-server fa-2x text-success mb-3"></i>
+                        <h5 class="fw-bold mb-4">Systèmes & Réseaux</h5>
+                        <div class="d-flex flex-wrap justify-content-center">
+                            <div class="skill-badge"><i class="fab fa-linux"></i> Linux</div>
+                            <div class="skill-badge"><i class="fas fa-network-wired text-success"></i> Admin Réseau</div>
+                            <div class="skill-badge"><i class="fas fa-network-wired text-primary"></i> Packet Tracer</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 4 : Projets -->
+    <section id="projets" class="section-padding">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">Mes Projets</h2>
+            
+            <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4 mt-4">
+                <!-- Projet 1 -->
+                <div class="col" data-aos="fade-up" data-aos-delay="100">
+                    <div class="card project-card">
+                        <div class="project-icon-container" style="background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);">
+                            <i class="fas fa-calendar-check"></i>
+                        </div>
+                        <div class="card-body p-4 d-flex flex-column">
+                            <h5 class="card-title fw-bold">Réservation de salles</h5>
+                            <p class="card-text text-secondary mb-3 small">
+                                Application de gestion des emplois du temps et d'attribution des ressources pédagogiques scolaires.
+                            </p>
+                            <div class="mb-4">
+                                <span class="badge bg-secondary">HTML</span>
+                                <span class="badge bg-secondary">Bootstrap 5</span>
+                                <span class="badge bg-secondary">FullCalendar.js</span>
+                            </div>
+                            <div class="mt-auto d-flex gap-2">
+                                <a href="#" class="btn btn-sm btn-outline-primary w-100">Démo</a>
+                                <a href="#" class="btn btn-sm btn-dark w-100"><i class="fab fa-github me-1"></i> Code</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Projet 2 -->
+                <div class="col" data-aos="fade-up" data-aos-delay="200">
+                    <div class="card project-card">
+                        <div class="project-icon-container" style="background: linear-gradient(135deg, #11998e, #38ef7d);">
+                            <i class="fas fa-shopping-cart"></i>
+                        </div>
+                        <div class="card-body p-4 d-flex flex-column">
+                            <h5 class="card-title fw-bold">DJORDYSHOP</h5>
+                            <p class="card-text text-secondary mb-3 small">
+                                Plateforme e-commerce complète. Gestion du catalogue, système de panier d'achat et interface optimisée.
+                            </p>
+                            <div class="mb-4">
+                                <span class="badge bg-secondary">HTML/CSS</span>
+                                <span class="badge bg-secondary">UI/UX Design</span>
+                            </div>
+                            <div class="mt-auto d-flex gap-2">
+                                <a href="#" class="btn btn-sm btn-outline-primary w-100">Démo</a>
+                                <a href="#" class="btn btn-sm btn-dark w-100"><i class="fab fa-github me-1"></i> Code</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Projet 3 -->
+                <div class="col" data-aos="fade-up" data-aos-delay="300">
+                    <div class="card project-card">
+                        <div class="project-icon-container" style="background: linear-gradient(135deg, #8E2DE2, #4A00E0);">
+                            <i class="fas fa-id-badge"></i>
+                        </div>
+                        <div class="card-body p-4 d-flex flex-column">
+                            <h5 class="card-title fw-bold">Site vitrine Personnel</h5>
+                            <p class="card-text text-secondary mb-3 small">
+                                Conception d'un portfolio web responsive et moderne (ce site web) pour centraliser mes projets.
+                            </p>
+                            <div class="mb-4">
+                                <span class="badge bg-secondary">HTML/CSS</span>
+                                <span class="badge bg-secondary">Bootstrap 5</span>
+                                <span class="badge bg-secondary">JS Animations</span>
+                            </div>
+                            <div class="mt-auto d-flex gap-2">
+                                <a href="#" class="btn btn-sm btn-outline-primary w-100">Démo</a>
+                                <a href="#" class="btn btn-sm btn-dark w-100"><i class="fab fa-github me-1"></i> Code</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 5 : Formulaire de Contact -->
+    <section id="contact" class="section-padding bg-alt">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">Travaillons Ensemble</h2>
+            <p class="text-center text-secondary mb-5" data-aos="fade-up" data-aos-delay="100">Une opportunité, un projet ou une question ? N'hésitez pas à m'écrire.</p>
+            
+            <div class="row justify-content-center">
+                <div class="col-lg-8" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="about-card p-4 p-md-5">
+                        <form action="https://formspree.io/f/VOTRE_ID_FORMSPREE" method="POST">
+                            <div class="row g-4">
+                                <div class="col-md-6">
+                                    <label for="name" class="form-label fw-bold">Nom & Prénoms</label>
+                                    <input type="text" class="form-control" id="name" name="name" placeholder="John Doe" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="email" class="form-label fw-bold">Adresse Email</label>
+                                    <input type="email" class="form-control" id="email" name="email" placeholder="john@example.com" required>
+                                </div>
+                                <div class="col-12">
+                                    <label for="message" class="form-label fw-bold">Votre message</label>
+                                    <textarea class="form-control" id="message" name="message" rows="5" placeholder="Bonjour, je vous contacte pour..." required></textarea>
+                                </div>
+                                <div class="col-12 text-center mt-4">
+                                    <button type="submit" class="btn btn-primary px-5 py-3 rounded-pill fw-bold shadow-sm">
+                                        <i class="fas fa-paper-plane me-2"></i>Envoyer le message
+                                    </button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pied de page (Footer) -->
+    <footer class="footer py-5 text-center">
+        <div class="container">
+            <div class="mb-4" data-aos="fade-up">
+                <a href="tel:0706109801" class="text-decoration-none text-light fs-4 fw-bold" aria-label="M'appeler">
+                    <i class="fas fa-phone-alt me-2 text-primary"></i>0706109801
+                </a>
+            </div>
+            <div class="d-flex justify-content-center mb-4" data-aos="fade-up" data-aos-delay="100">
+                <a href="https://github.com/" target="_blank" class="social-link mx-3" aria-label="Mon GitHub"><i class="fab fa-github fa-2x"></i></a>
+                <a href="#" class="social-link mx-3" aria-label="Mon LinkedIn"><i class="fab fa-linkedin fa-2x"></i></a>
+            </div>
+            <div class="border-top border-secondary pt-4 mt-4">
+                <p class="mb-0 small text-secondary">&copy; 2026 Bassa Bassa Jordan. Fait avec passion. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bouton Retour en haut -->
+    <button onclick="topFunction()" id="scrollTopBtn" title="Retour en haut">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Bootstrap 5 JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Animation on Scroll (AOS) JS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    
+    <!-- Scripts personnalisés -->
+    <script>
+        // Initialiser les animations AOS
+        AOS.init({
+            once: true,
+            offset: 80,
+            duration: 800
+        });
+
+        // --- Typing Effect Logic ---
+        const textArray = ["Étudiant en Informatique.", "Développeur Web Junior.", "Passionné par les Nouvelles Technologies.", "Administrateur Réseau en formation."];
+        const typingDelay = 200;
+        const erasingDelay = 50;
+        const newTextDelay = 2000;
+        let textArrayIndex = 0;
+        let charIndex = 0;
+        const typedTextSpan = document.querySelector(".typed-text");
+
+        function type() {
+            if (charIndex < textArray[textArrayIndex].length) {
+                typedTextSpan.textContent += textArray[textArrayIndex].charAt(charIndex);
+                charIndex++;
+                setTimeout(type, typingDelay);
+            } else {
+                setTimeout(erase, newTextDelay);
+            }
+        }
+
+        function erase() {
+            if (charIndex > 0) {
+                typedTextSpan.textContent = textArray[textArrayIndex].substring(0, charIndex - 1);
+                charIndex--;
+                setTimeout(erase, erasingDelay);
+            } else {
+                textArrayIndex++;
+                if (textArrayIndex >= textArray.length) textArrayIndex = 0;
+                setTimeout(type, typingDelay + 1100);
+            }
+        }
+        document.addEventListener("DOMContentLoaded", function() {
+            if(textArray.length) setTimeout(type, newTextDelay + 250);
+        });
+
+        // --- Smooth Scroll pour la Navbar ---
+        document.querySelectorAll('a.nav-link').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                if (this.getAttribute('href').startsWith('#')) {
+                    e.preventDefault();
+                    const targetId = this.getAttribute('href');
+                    const targetElement = document.querySelector(targetId);
+                    if (targetElement) {
+                        const navbarHeight = document.querySelector('.navbar').offsetHeight;
+                        const targetPosition = targetElement.getBoundingClientRect().top + window.pageYOffset - navbarHeight;
+                        window.scrollTo({
+                            top: targetPosition,
+                            behavior: 'smooth'
+                        });
+                    }
+                }
+            });
+        });
+
+        // --- Mode Sombre (Dark Mode) ---
+        const themeToggle = document.getElementById('theme-toggle');
+        const body = document.body;
+        const icon = themeToggle.querySelector('i');
+
+        themeToggle.addEventListener('click', () => {
+            body.classList.toggle('dark-mode');
+            if (body.classList.contains('dark-mode')) {
+                icon.classList.remove('fa-moon');
+                icon.classList.add('fa-sun');
+                icon.style.color = '#f1c40f'; // Soleil jaune
+            } else {
+                icon.classList.remove('fa-sun');
+                icon.classList.add('fa-moon');
+                icon.style.color = ''; // Reset couleur
+            }
+        });
+
+        // --- Bouton "Retour en haut" ---
+        let mybutton = document.getElementById("scrollTopBtn");
+        window.onscroll = function() {scrollFunction()};
+
+        function scrollFunction() {
+            if (document.body.scrollTop > 300 || document.documentElement.scrollTop > 300) {
+                mybutton.style.display = "block";
+            } else {
+                mybutton.style.display = "none";
+            }
+        }
+
+        function topFunction() {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        }
+    </script>
+</body>
+</html>
